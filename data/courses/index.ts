@@ -8,6 +8,8 @@ import f5LoadBalancer from "./f5-load-balacer-training-hyderabad";
 import ccnpCoreTrainingHyderabad from "./ccnp-core-training-hyderabad";
 import CloudSecuritycourse from "./cloud-security-training-hyderabad";
 import ciscoSdcourse from "./cisco-sdwan-training-hyderabad";
+import linux from "./linux-administration-training-hyderabad";
+import cyberSecurity from "./cyber-security-training-hyderabad";
 export const courses = [
   ccna,
   ccnp,
@@ -18,5 +20,7 @@ export const courses = [
   f5LoadBalancer,
   ccnpCoreTrainingHyderabad,
   CloudSecuritycourse,
-  ciscoSdcourse
+  ciscoSdcourse,
+  linux,
+  cyberSecurity,
 ];

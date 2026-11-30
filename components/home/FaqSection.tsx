@@ -32,14 +32,14 @@ const faqs: FAQ[] = [
     category: "Courses",
     question: "What courses does NG Cloud Networks offer?",
     answerText:
-      "NG Cloud Networks offers CCNA, CCNP Enterprise, CCNP Core, AWS Cloud, Azure Cloud, Palo Alto Firewall, Fortigate Firewall, F5 Load Balancer, Cisco SD-WAN and Cloud Security training in Hyderabad.",
+      "NG Cloud Networks offers CCNA, CCNP Enterprise, CCNP Core, AWS Cloud, Azure Cloud, Palo Alto Firewall, Fortigate Firewall, F5 Load Balancer, Cisco SD-WAN, Cloud Security, Linux Administration and Cyber Security training in Hyderabad.",
     answer: (
       <>
         NG Cloud Networks offers{" "}
-        <strong className="text-white">10 certification-focused programs</strong>
+        <strong className="text-white">12 training programs</strong>
         : CCNA, CCNP Enterprise, CCNP Core, AWS Cloud, Azure Cloud, Palo Alto
-        Firewall, Fortigate Firewall, F5 Load Balancer, Cisco SD-WAN and Cloud
-        Security training. View the full{" "}
+        Firewall, Fortigate Firewall, F5 Load Balancer, Cisco SD-WAN, Cloud
+        Security, Linux Administration and Cyber Security training. View the full{" "}
         <Link href="/courses" className="font-semibold text-[#D4AF37] underline underline-offset-2">
           course catalog
         </Link>

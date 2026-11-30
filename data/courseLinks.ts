@@ -49,6 +49,20 @@ export const courseLinks = [
     category: "Security",
   },
   {
+    slug: "linux-administration",
+    href: "/courses/linux-administration-training-hyderabad",
+    anchor: "Linux Administration Training Hyderabad",
+    subtitle: "Red Hat Linux Servers",
+    category: "Cloud",
+  },
+  {
+    slug: "cyber-security",
+    href: "/courses/cyber-security-training-hyderabad",
+    anchor: "Cyber Security Training Hyderabad",
+    subtitle: "SOC & Ethical Hacking",
+    category: "Security",
+  },
+  {
     slug: "palo-alto-firewall",
     href: "/courses/palo-alto-firewall-training-hyderabad",
     anchor: "Palo Alto Firewall Training Hyderabad",

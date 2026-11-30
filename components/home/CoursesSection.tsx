@@ -66,9 +66,9 @@ export default function CoursesSection() {
               text-white/68
             "
           >
-            NG Cloud Networks offers 10 certification-focused training
-            programs in Hyderabad across Cisco networking, cloud platforms
-            and enterprise security, each built around practical labs and
+            NG Cloud Networks offers 12 training programs in
+            Hyderabad across Cisco networking, Linux, cloud platforms and
+            cyber security, each built around practical labs and
             placement-oriented mentorship.
           </p>
         </header>

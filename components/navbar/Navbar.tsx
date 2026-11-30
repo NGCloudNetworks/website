@@ -528,13 +528,13 @@ export default function Navbar() {
               className="
               relative
               w-full
-              max-w-[520px]
+              max-w-[440px]
               overflow-hidden
-              rounded-[34px]
+              rounded-[24px]
               border
               border-[#D4AF37]/20
               bg-[#080808]
-              p-8
+              p-6
             "
             >
 
@@ -565,9 +565,9 @@ export default function Navbar() {
               <h2
                 className="
                 mt-7
-                text-[38px]
+                text-[26px]
                 font-black
-                leading-[1]
+                leading-[1.1]
                 tracking-[-0.03em]
                 text-white
               "
@@ -695,281 +695,125 @@ export default function Navbar() {
       }
 
       {/* DEMO MODAL */}
-      {
-        demoOpen && (
+      {demoOpen && (
+        <div className="fixed inset-0 z-[90] flex items-start justify-center overflow-y-auto bg-black/75 px-4 py-6 backdrop-blur-md sm:items-center">
+          <div className="relative w-full max-w-[540px] rounded-[24px] border border-[#D4AF37]/20 bg-[#080808] p-6 sm:p-7">
 
-          <div
-            className="
-    fixed
-    inset-0
-    z-[90]
-    overflow-y-auto
-    bg-black/75
-    px-5
-    py-10
-    backdrop-blur-md
-  "
-          >
-
-            <div
-              className="
-              relative
-              mx-auto
-              mt-10
-              w-full
-              max-w-[720px]
-              overflow-hidden
-              rounded-[36px]
-              border
-              border-[#D4AF37]/20
-              bg-[#080808]
-              p-8
-              lg:p-10
-            "
+            <button
+              onClick={() => setDemoOpen(false)}
+              aria-label="Close"
+              className="absolute right-4 top-4 text-white/60 transition-colors hover:text-white"
             >
+              <X className="h-5 w-5" />
+            </button>
 
-              <button
-                onClick={() => setDemoOpen(false)}
-                aria-label="Close"
-                className="absolute right-5 top-5 text-white/60"
-              >
-                <X className="h-6 w-6" />
-              </button>
-
-              <div className="max-w-[620px]">
-
-                <div
-                  className="
-                  inline-flex
-                  items-center
-                  gap-2
-                  rounded-full
-                  border
-                  border-[#D4AF37]/20
-                  bg-[#D4AF37]/5
-                  px-4
-                  py-2
-                "
-                >
-
-                  <Clock3 className="h-4 w-4 text-[#D4AF37]" />
-
-                  <span className="text-sm text-[#D4AF37]">
-                    Schedule Your Free Demo Session
-                  </span>
-
-                </div>
-
-                <h2
-                  className="
-                  mt-6
-                  text-[42px]
-                  font-black
-                  leading-[1]
-                  tracking-[-0.04em]
-                  text-white
-                "
-                >
-                  Book Your Demo Class
-                </h2>
-
-                <p className="mt-5 text-[16px] leading-[1.9] text-white/60">
-                  Schedule a personalized demo session with our
-                  trainers and explore real-time enterprise labs,
-                  certification guidance and placement-focused training.
-                </p>
-
-              </div>
-
-              {/* FORM */}
-              <div className="mt-10 grid gap-5 md:grid-cols-2">
-
-                <input
-                  type="text"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  placeholder="Full Name"
-                  className="
-                  h-[58px]
-                  rounded-2xl
-                  border
-                  border-white/10
-                  bg-white/[0.03]
-                  px-5
-                  text-white
-                  outline-none
-                "
-                />
-
-                <input
-                  type="email"
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  placeholder="Email Address"
-                  className="
-                  h-[58px]
-                  rounded-2xl
-                  border
-                  border-white/10
-                  bg-white/[0.03]
-                  px-5
-                  text-white
-                  outline-none
-                "
-                />
-
-                <input
-                  type="tel"
-                  name="phone"
-                  value={formData.phone}
-                  onChange={handleChange}
-                  placeholder="Phone Number"
-                  className="
-                  h-[58px]
-                  rounded-2xl
-                  border
-                  border-white/10
-                  bg-white/[0.03]
-                  px-5
-                  text-white
-                  outline-none
-                "
-                />
-                <label htmlFor="course" className="sr-only">
-                  Select Course
-                </label>
-
-                <select
-                  id="course"
-                  name="course"
-                  value={formData.course}
-                  onChange={handleChange}
-                  className="
-                  h-[58px]
-                  rounded-2xl
-                  border
-                  border-white/10
-                  bg-[#111]
-                  px-5
-                  text-white
-                  outline-none
-                "
-                >
-
-                  <option>Select Course</option>
-
-                  {courseLinks.map((course) => (
-                    <option
-                      key={course.slug}
-                      value={course.anchor}
-                    >
-                      {course.anchor}
-                    </option>
-                  ))}
-
-                </select>
-
-                <input
-                  type="date"
-                  name="date"
-                  value={formData.date}
-                  onChange={handleChange}
-                  className="
-                  h-[58px]
-                  rounded-2xl
-                  border
-                  border-white/10
-                  bg-white/[0.03]
-                  px-5
-                  text-white
-                  outline-none
-                "
-                />
-                <label htmlFor="slot" className="sr-only">
-                  Select Time Slot
-                </label>
-                <select
-                  id="slot"
-                  name="slot"
-                  value={formData.slot}
-                  onChange={handleChange}
-                  className="
-                  h-[58px]
-                  rounded-2xl
-                  border
-                  border-white/10
-                  bg-[#111]
-                  px-5
-                  text-white
-                  outline-none
-                "
-                >
-
-                  <option>Select Time Slot</option>
-
-                  <option>Morning</option>
-
-                  <option>Afternoon</option>
-
-                  <option>Evening</option>
-
-                </select>
-
-              </div>
-
-              <textarea
-                name="message"
-                value={formData.message}
-                onChange={handleChange}
-                placeholder="Message (Optional)"
-                className="
-                mt-5
-                min-h-[140px]
-                w-full
-                rounded-3xl
-                border
-                border-white/10
-                bg-white/[0.03]
-                p-5
-                text-white
-                outline-none
-              "
-              />
-
-              <button
-                type="button"
-                onClick={handleSubmit}
-                disabled={loading}
-                className="
-    mt-6
-    flex
-    h-[60px]
-    w-full
-    items-center
-    justify-center
-    gap-3
-    rounded-2xl
-    bg-[#D4AF37]
-    text-[15px]
-    font-semibold
-    text-black
-    disabled:opacity-70
-  "
-              >
-                <ShieldCheck className="h-4 w-4" />
-
-                {loading
-                  ? "Submitting..."
-                  : "Submit Demo Request"}
-              </button>
-
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/20 bg-[#D4AF37]/5 px-3 py-1.5">
+              <Clock3 className="h-3.5 w-3.5 text-[#D4AF37]" />
+              <span className="text-xs text-[#D4AF37]">Free Demo Session</span>
             </div>
 
+            <h2 className="mt-4 text-[26px] font-black leading-[1.1] tracking-[-0.03em] text-white">
+              Book Your Demo Class
+            </h2>
+
+            <p className="mt-2 text-[14px] leading-[1.6] text-white/60">
+              Pick a course and a time. Our team will confirm your demo shortly.
+            </p>
+
+            {/* FORM */}
+            <div className="mt-5 grid gap-3 sm:grid-cols-2">
+              <input
+                type="text"
+                name="name"
+                value={formData.name}
+                onChange={handleChange}
+                placeholder="Full Name"
+                className="h-[46px] w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 text-[14px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-[#D4AF37]/50"
+              />
+
+              <input
+                type="tel"
+                name="phone"
+                value={formData.phone}
+                onChange={handleChange}
+                placeholder="Phone Number"
+                className="h-[46px] w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 text-[14px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-[#D4AF37]/50"
+              />
+
+              <input
+                type="email"
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
+                placeholder="Email Address"
+                className="h-[46px] w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 text-[14px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-[#D4AF37]/50 sm:col-span-2"
+              />
+
+              <label htmlFor="course" className="sr-only">
+                Select Course
+              </label>
+              <select
+                id="course"
+                name="course"
+                value={formData.course}
+                onChange={handleChange}
+                className="h-[46px] w-full rounded-xl border border-white/10 bg-[#111] px-4 text-[14px] text-white outline-none transition-colors focus:border-[#D4AF37]/50 sm:col-span-2"
+              >
+                <option value="">Select Course</option>
+                {courseLinks.map((course) => (
+                  <option key={course.slug} value={course.anchor}>
+                    {course.anchor}
+                  </option>
+                ))}
+              </select>
+
+              <input
+                type="date"
+                name="date"
+                value={formData.date}
+                onChange={handleChange}
+                aria-label="Preferred date"
+                className="h-[46px] w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 text-[14px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-[#D4AF37]/50"
+              />
+
+              <label htmlFor="slot" className="sr-only">
+                Select Time Slot
+              </label>
+              <select
+                id="slot"
+                name="slot"
+                value={formData.slot}
+                onChange={handleChange}
+                className="h-[46px] w-full rounded-xl border border-white/10 bg-[#111] px-4 text-[14px] text-white outline-none transition-colors focus:border-[#D4AF37]/50"
+              >
+                <option value="">Time Slot</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+
+            <textarea
+              name="message"
+              value={formData.message}
+              onChange={handleChange}
+              placeholder="Message (optional)"
+              rows={2}
+              className="mt-3 w-full resize-none rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-[14px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-[#D4AF37]/50"
+            />
+
+            <button
+              type="button"
+              onClick={handleSubmit}
+              disabled={loading}
+              className="mt-4 flex h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#D4AF37] text-[14px] font-semibold text-black transition-all hover:shadow-[0_0_25px_rgba(212,175,55,0.3)] disabled:opacity-70"
+            >
+              <ShieldCheck className="h-4 w-4" />
+              {loading ? "Submitting..." : "Submit Demo Request"}
+            </button>
           </div>
-        )
-      }
+        </div>
+      )}
 
       {/* MOBILE MENU */}
       {/* MOBILE MENU */}

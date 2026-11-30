@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "All Courses – Networking, Cloud & Security Training | NG Cloud Networks",
     description:
-      "10 certification-focused training programs in Hyderabad across Cisco networking, cloud platforms and enterprise security. Compare duration, fees and level.",
+      "12 training programs in Hyderabad across Cisco networking, Linux, cloud platforms and cyber security. Compare duration, fees and level.",
     url: "https://www.ngcloudnetworks.com/courses",
     siteName: "NG Cloud Networks",
     locale: "en_IN",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 // Derived from each course's category — kept simple and explicit rather than
 // guessed, so it's obvious where to correct it if a course is miscategorized
 function levelForCourse(course: Course): "Beginner" | "Intermediate" | "Advanced" {
-  if (course.slug.includes("ccna")) return "Beginner";
+  if (course.slug.includes("ccna") || course.slug.includes("linux") || course.slug === "cyber-security-training-hyderabad") return "Beginner";
   if (course.slug.includes("core") || course.slug.includes("enterprise")) return "Intermediate";
   return "Advanced";
 }
@@ -163,7 +163,7 @@ export default function CoursesHubPage() {
               "
             >
               <GraduationCap className="h-4 w-4" aria-hidden="true" />
-              10 Certification-Focused Programs
+              12 Training Programs
             </span>
 
             <h1
@@ -180,10 +180,11 @@ export default function CoursesHubPage() {
             {/* Self-contained, citable direct-answer paragraph */}
             <p className="mx-auto mt-6 max-w-[760px] text-[16px] leading-[1.9] text-white/70">
               NG Cloud Networks offers{" "}
-              <strong className="text-white">10 certification-focused programs</strong>{" "}
+              <strong className="text-white">12 training programs</strong>{" "}
               in Hyderabad: CCNA, CCNP Enterprise, CCNP Core, AWS Cloud, Azure
               Cloud, Palo Alto Firewall, Fortigate Firewall, F5 Load
-              Balancer, Cisco SD-WAN and Cloud Security. Each course
+              Balancer, Cisco SD-WAN, Cloud Security, Linux Administration
+              and Cyber Security. Each course
               includes live instructor-led sessions, enterprise practical
               labs, certification guidance and placement assistance.
             </p>

@@ -14,6 +14,8 @@ const heroCourses = [
   { label: "FortiGate Firewall", href: "/courses/fortigate-firewall-training-hyderabad" },
   { label: "F5 Load Balancer", href: "/courses/f5-load-balancer-training-hyderabad" },
   { label: "Cisco SD-WAN", href: "/courses/cisco-sdwan-training-hyderabad" },
+  { label: "Linux Administration", href: "/courses/linux-administration-training-hyderabad" },
+  { label: "Cyber Security", href: "/courses/cyber-security-training-hyderabad" },
 ];
 
 export default function HeroSection() {
@@ -25,7 +27,7 @@ export default function HeroSection() {
     url: "https://www.ngcloudnetworks.com",
     logo: "https://www.ngcloudnetworks.com/logo/ng-icon.png",
     description:
-      "NG Cloud Networks is a networking, cloud and cybersecurity training institute in Hyderabad with branches in Ameenpur and Ameerpet, offering CCNA, CCNP Enterprise, CCNP Core, AWS, Microsoft Azure, Multi-Cloud Security, Palo Alto Firewall, FortiGate Firewall, F5 Load Balancer and Cisco SD-WAN training with hands-on labs and placement support.",
+      "NG Cloud Networks is a networking, cloud and cybersecurity training institute in Hyderabad with branches in Ameenpur and Ameerpet, offering CCNA, CCNP Enterprise, CCNP Core, AWS, Microsoft Azure, Multi-Cloud Security, Palo Alto Firewall, FortiGate Firewall, F5 Load Balancer, Cisco SD-WAN, Linux Administration and Cyber Security training with hands-on labs and placement support.",
     address: {
       "@type": "PostalAddress",
       streetAddress:
@@ -51,6 +53,8 @@ export default function HeroSection() {
       "FortiGate Firewall",
       "F5 Load Balancer",
       "Cisco SD-WAN",
+      "Linux Administration",
+      "Cyber Security",
       "Network Security",
     ],
   };
@@ -116,8 +120,8 @@ export default function HeroSection() {
           NG Cloud Networks is a networking, cloud and cybersecurity training
           institute with branches in Ameenpur and Ameerpet, Hyderabad. We teach CCNA, CCNP Enterprise,
           CCNP Core, AWS, Microsoft Azure, Multi-Cloud Security, Palo Alto
-          Firewall, FortiGate Firewall, F5 Load Balancer and Cisco SD-WAN
-          through live online and classroom batches with hands-on enterprise
+          Firewall, FortiGate Firewall, F5 Load Balancer, Cisco SD-WAN, Linux
+          Administration and Cyber Security through live online and classroom batches with hands-on enterprise
           labs. Training is led by {trainer.name}, a{" "}
           {trainer.designation.toLowerCase()} with{" "}
           {trainer.experience.toLowerCase()} of industry experience, and
