@@ -16,6 +16,7 @@ import ccnavsccnp from "./networking/ccna-vs-ccnp-which-should-you-learn-first";
 import awsvsazure from "./cloud/aws-vs-azure-which-cloud-platform-should-learn-in-2026";
 import networkVscloud from "./Career/network-engineer-vs-cloud-engineer-which-career-path-fits-you";
 import ccnpVSccie from "./networking/ccnp-vs-ccie-is-it-worth-the-jump";
+import bestCyberSecurity from "./security/best-cyber-security-training-in-hyderabad";
 
 export const blogs = [
   paloAltoVsFortigate,
@@ -36,4 +37,5 @@ export const blogs = [
   awsvsazure,
   networkVscloud,
   ccnpVSccie,
+  bestCyberSecurity,
 ];
