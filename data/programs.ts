@@ -1,5 +1,5 @@
 // data/programs.ts
-// Combined-course offers for the 1 December 2026 batch. Individual course fees and durations stay as on each course page.
+// Combined-course offers for the 15 December 2026 batch. Individual course fees and durations stay as on each course page.
 // Update START_DATE, the fee and the slots here when the offer changes; the pages read everything from this file.
 import { SITE } from "@/lib/site";
 
@@ -37,17 +37,17 @@ export const NETWORK_SECURITY: Program = {
   path: "/network-security-engineer-course-hyderabad",
   seoTitle: "Network Security Engineer Course in Hyderabad | NG Cloud",
   seoDescription:
-    "CCNA + CCNP + Palo Alto + FortiGate in one 4-month program at Ameerpet, Hyderabad. 5 students per batch, starts 1 Dec 2026. ₹30,000 + GST.",
+    "CCNA + CCNP + Palo Alto + FortiGate in one 4-month program at Ameerpet, Hyderabad. 5 students per batch, starts 15 Dec 2026. ₹30,000 + GST.",
   h1: "Network Security Engineer Course in Hyderabad",
   eyebrow: "December 2026 batch · Ameerpet",
   intro:
-    "A combined 4-month program that takes you from CCNA routing and switching, through CCNP Enterprise, to Palo Alto and FortiGate firewalls, with hands-on practice on real devices. Batches are limited to 5 students and start on 1 December 2026 at our Ameerpet branch, in the classroom or live online.",
+    "A combined 4-month program that takes you from CCNA routing and switching, through CCNP Enterprise, to Palo Alto and FortiGate firewalls, with hands-on practice on real devices. Batches are limited to 5 students and start on 15 December 2026 at our Ameerpet branch, in the classroom or live online.",
   fee: 30000,
   gstPercent: GST,
   duration: "4 months",
   batchSize: "5 students per batch",
-  startDate: "2026-12-01",
-  startLabel: "1 December 2026",
+  startDate: "2026-12-15",
+  startLabel: "15 December 2026",
   slots: ["9:00 AM – 10:30 AM", "4:00 PM – 5:30 PM", "8:00 PM – 9:30 PM"],
   modules: [
     { name: "CCNA 200-301", detail: "Routing and switching fundamentals, IP addressing, VLANs, OSPF, ACLs and troubleshooting.", href: "/courses/ccna-training-hyderabad" },
@@ -65,7 +65,7 @@ export const NETWORK_SECURITY: Program = {
     { title: "Offline and online", text: "Practise in our lab, or connect remotely, so online students are not left with theory only." },
   ],
   priceNote:
-    "Taken separately, the four courses are listed at ₹10,000 + ₹15,000 + ₹10,000 + ₹10,000 = ₹45,000 before GST on our course pages. This combined offer is for the 1 December 2026 batch.",
+    "Taken separately, the four courses are listed at ₹10,000 + ₹15,000 + ₹10,000 + ₹10,000 = ₹45,000 before GST on our course pages. This combined offer is for the 15 December 2026 batch.",
   faqs: [
     { q: "What does the Network Security Engineer course include?", a: "It covers CCNA, CCNP Enterprise (ENCOR and ENARSI), Palo Alto Firewall and FortiGate Firewall in one 4-month program. Practice is on real devices in our lab." },
     { q: "What is the fee?", a: "₹30,000 plus 18% GST (₹5,400), so ₹35,400 in total. Exam vouchers are not included." },
@@ -82,17 +82,17 @@ export const CLOUD_SECURITY: Program = {
   path: "/cloud-security-combo-course-hyderabad",
   seoTitle: "Cloud Security Combined Course in Hyderabad | NG Cloud",
   seoDescription:
-    "CCNA + Linux + AWS + Multi Cloud Security (AWS, Azure, GCP) in one 3-month program at Ameerpet. 5 per batch, starts 1 Dec 2026. ₹19,999 + GST.",
+    "CCNA + Linux + AWS + Multi Cloud Security (AWS, Azure, GCP) in one 3-month program at Ameerpet. 5 per batch, starts 15 Dec 2026. ₹19,999 + GST.",
   h1: "Cloud Security Combined Course in Hyderabad",
   eyebrow: "December 2026 batch · Ameerpet",
   intro:
-    "A combined 3-month program that builds the networking and Linux base, then moves into AWS cloud security and multi-cloud security across AWS, Azure and GCP. The batch is limited to 5 members, starts on 1 December 2026 and meets at 5:00 PM at our Ameerpet branch.",
+    "A combined 3-month program that builds the networking and Linux base, then moves into AWS cloud security and multi-cloud security across AWS, Azure and GCP. The batch is limited to 5 members, starts on 15 December 2026 and meets at 5:00 PM at our Ameerpet branch.",
   fee: 19999,
   gstPercent: GST,
   duration: "3 months",
   batchSize: "5 members per batch",
-  startDate: "2026-12-01",
-  startLabel: "1 December 2026",
+  startDate: "2026-12-15",
+  startLabel: "15 December 2026",
   slots: ["5:00 PM"],
   modules: [
     { name: "CCNA (Routing and Switching)", detail: "Networking fundamentals that every cloud and security role builds on.", href: "/courses/ccna-training-hyderabad" },
@@ -111,7 +111,7 @@ export const CLOUD_SECURITY: Program = {
     { q: "What is the fee?", a: "₹19,999 plus 18% GST (about ₹3,600), so about ₹23,599 in total. Exam vouchers are not included." },
     { q: "Can a beginner join?", a: "Yes. The program starts with CCNA and Linux, so you need basic computer skills and regular practice, not prior IT experience." },
     { q: "How many members are in a batch?", a: "Only 5." },
-    { q: "When is the class?", a: "The batch starts on 1 December 2026 and meets at 5:00 PM." },
+    { q: "When is the class?", a: "The batch starts on 15 December 2026 and meets at 5:00 PM." },
     { q: "Can I join a single course instead?", a: "Yes. Every course can be joined individually at the fee and duration on its course page." },
   ],
   formLabel: "Cloud Security program (CCNA + Linux + AWS + Multi Cloud Security)",

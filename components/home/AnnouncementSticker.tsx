@@ -17,7 +17,7 @@ export default function AnnouncementTicker() {
 
       <span className="announcement-separator">•</span>
 
-      <span>STARTS 1 DECEMBER 2026</span>
+      <span>STARTS 15 DECEMBER 2026</span>
 
       <span className="announcement-separator">•</span>
 
