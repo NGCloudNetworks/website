@@ -46,7 +46,7 @@ export const NETWORK_SECURITY: Program = {
   gstPercent: GST,
   duration: "4 months",
   batchSize: "5 students per batch",
-  startDate: "2026-12-15",
+  startDate: "2026-12-01",
   startLabel: "15 December 2026",
   slots: ["9:00 AM – 10:30 AM", "4:00 PM – 5:30 PM", "8:00 PM – 9:30 PM"],
   modules: [
@@ -82,16 +82,16 @@ export const CLOUD_SECURITY: Program = {
   path: "/cloud-security-combo-course-hyderabad",
   seoTitle: "Cloud Security Combined Course in Hyderabad | NG Cloud",
   seoDescription:
-    "CCNA + Linux + AWS + Multi Cloud Security (AWS, Azure, GCP) in one 3-month program at Ameerpet. 5 per batch, starts 15 Dec 2026. ₹19,999 + GST.",
+    "CCNA + Linux + AWS + Multi Cloud Security (AWS, Azure, GCP) in one 3-month program at Ameerpet. 5 per batch, starts 15 Dec 2026. ₹25,000 + GST.",
   h1: "Cloud Security Combined Course in Hyderabad",
   eyebrow: "December 2026 batch · Ameerpet",
   intro:
     "A combined 3-month program that builds the networking and Linux base, then moves into AWS cloud security and multi-cloud security across AWS, Azure and GCP. The batch is limited to 5 members, starts on 15 December 2026 and meets at 5:00 PM at our Ameerpet branch.",
-  fee: 19999,
+  fee: 25000,
   gstPercent: GST,
   duration: "3 months",
   batchSize: "5 members per batch",
-  startDate: "2026-12-15",
+  startDate: "2026-12-01",
   startLabel: "15 December 2026",
   slots: ["5:00 PM"],
   modules: [
@@ -108,7 +108,7 @@ export const CLOUD_SECURITY: Program = {
   extras: [],
   faqs: [
     { q: "What does the Cloud Security combined course include?", a: "It covers CCNA, Linux Administration, AWS Cloud Security and Multi Cloud Security across AWS, Azure and GCP, in one 3-month program." },
-    { q: "What is the fee?", a: "₹19,999 plus 18% GST (about ₹3,600), so about ₹23,599 in total. Exam vouchers are not included." },
+    { q: "What is the fee?", a: "₹25,000 plus 18% GST (₹4,500), so ₹29,500 in total. Exam vouchers are not included." },
     { q: "Can a beginner join?", a: "Yes. The program starts with CCNA and Linux, so you need basic computer skills and regular practice, not prior IT experience." },
     { q: "How many members are in a batch?", a: "Only 5." },
     { q: "When is the class?", a: "The batch starts on 15 December 2026 and meets at 5:00 PM." },
