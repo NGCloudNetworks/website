@@ -30,6 +30,37 @@ const blog: Blog = {
 .ng-network-vs-cloud .ng-intro{font-size:1.12rem;color:#314358}.ng-network-vs-cloud .ng-hero{background:radial-gradient(circle at 90% 0%,rgba(212,175,55,.2),transparent 34%),linear-gradient(135deg,#050505,#171717 70%,#090909);border:1px solid #8e7320;border-radius:22px;padding:clamp(1.3rem,4vw,2.4rem);color:#f6f3e8;margin:0 0 1.7rem;box-shadow:0 18px 45px #00000012}.ng-network-vs-cloud .ng-eyebrow{color:#f0d77a;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.75rem}.ng-network-vs-cloud .ng-hero h2{color:#fff;font-size:clamp(1.7rem,4vw,2.65rem);margin:.1rem 0 .9rem;padding:0;border:0}.ng-network-vs-cloud .ng-hero p{color:#e5e0d2;max-width:72ch}.ng-network-vs-cloud .ng-pills{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}.ng-network-vs-cloud .ng-pill{border:1px solid #d4af3780;background:#d4af3718;border-radius:999px;padding:.35rem .7rem;color:#f5f0df;font-size:.83rem}
 .ng-network-vs-cloud .ng-answer{border:1px solid #d4af37;border-left:5px solid var(--ng-gold);background:linear-gradient(110deg,#fff9e7,#fffdf8);border-radius:14px;padding:1.2rem 1.25rem;margin:1.3rem 0;box-shadow:0 8px 24px #4a39000a}.ng-network-vs-cloud .ng-note{border:1px solid #e0cd83;background:#fffdf5;border-radius:12px;padding:1rem 1.1rem;margin:1.3rem 0}.ng-network-vs-cloud .ng-warning{border:1px solid #d9c48a;background:#fff9ed;border-radius:12px;padding:1rem 1.1rem;margin:1.3rem 0}.ng-network-vs-cloud .ng-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.2rem 0}.ng-network-vs-cloud .ng-card{border:1px solid var(--ng-line);border-top:3px solid var(--ng-gold);border-radius:15px;padding:1.1rem;background:linear-gradient(180deg,#fffefa,#fff);box-shadow:0 7px 22px #3226000d}.ng-network-vs-cloud .ng-card h3{margin:.1rem 0 .55rem;color:#29230f}.ng-network-vs-cloud .ng-card ul{margin-bottom:0}.ng-network-vs-cloud .ng-table-wrap{width:100%;overflow-x:auto;border:1px solid var(--ng-line);border-radius:13px;margin:1.25rem 0;box-shadow:0 8px 22px #32260008}.ng-network-vs-cloud table{border-collapse:collapse;width:100%;min-width:650px;font-size:.94rem;line-height:1.6}.ng-network-vs-cloud th{background:linear-gradient(100deg,#080808,#24200f);color:#f8f3df;text-align:left;padding:.85rem;vertical-align:top;border-bottom:2px solid var(--ng-gold)}.ng-network-vs-cloud td{padding:.8rem .85rem;border-top:1px solid var(--ng-line);vertical-align:top}.ng-network-vs-cloud tbody tr:nth-child(even){background:#fbf8ee}.ng-network-vs-cloud tbody tr:hover{background:#fff4c9}.ng-network-vs-cloud .ng-toc{border:1px solid #d7c57e;border-radius:15px;background:linear-gradient(135deg,#fffdf5,#f8f3e2);padding:1.2rem 1.3rem;margin:1.5rem 0}.ng-network-vs-cloud .ng-toc strong{display:block;font-size:1.05rem;margin-bottom:.5rem;color:#211b09}.ng-network-vs-cloud .ng-toc ol{columns:2;column-gap:2rem;margin:.35rem 0 0}.ng-network-vs-cloud .ng-toc li{break-inside:avoid;margin:.25rem 0}.ng-network-vs-cloud .ng-cta{background:radial-gradient(circle at 100% 0%,#3b3012,transparent 42%),linear-gradient(135deg,#050505,#1b1b1b);border:1px solid #8e7320;color:#f8f5e9;border-radius:18px;padding:1.5rem;margin:2rem 0;box-shadow:0 16px 35px #00000012}.ng-network-vs-cloud .ng-cta h2{color:#fff;margin-top:0;padding-left:0;border:0}.ng-network-vs-cloud .ng-cta p{color:#e5dfcf}.ng-network-vs-cloud .ng-cta strong{color:#f5df8a}.ng-network-vs-cloud .ng-cta a{color:#f0d77a;font-weight:700}.ng-network-vs-cloud .ng-checklist{list-style:none;padding:0}.ng-network-vs-cloud .ng-checklist li{position:relative;padding-left:1.65rem}.ng-network-vs-cloud .ng-checklist li:before{content:"✓";position:absolute;left:0;color:#927000;font-weight:900}.ng-network-vs-cloud .ng-faq{border-bottom:1px solid var(--ng-line);padding:.9rem 0}.ng-network-vs-cloud .ng-faq h3{margin:.1rem 0 .4rem;font-size:1.08rem}.ng-network-vs-cloud footer{border-top:2px solid var(--ng-gold);margin-top:2rem;padding-top:1rem}.ng-network-vs-cloud blockquote{margin:1.2rem 0;padding:1rem 1.2rem;border-left:4px solid var(--ng-gold);background:#faf6e8;color:#38301a;border-radius:0 10px 10px 0}
 @media(max-width:700px){.ng-network-vs-cloud .ng-grid{grid-template-columns:1fr}.ng-network-vs-cloud .ng-toc ol{columns:1}.ng-network-vs-cloud{font-size:1rem}.ng-network-vs-cloud h2{margin-top:2.2rem}}
+
+/* Contrast fix: this article is rendered on the site's dark page background. */
+.ng-network-vs-cloud{color:#e8e5dc;--ng-ink:#e8e5dc;--ng-muted:#c4c0b5}
+.ng-network-vs-cloud h2{color:#f4e6a3}
+.ng-network-vs-cloud h3{color:#f0d77a}
+.ng-network-vs-cloud p,.ng-network-vs-cloud li{color:#e1ded5}
+.ng-network-vs-cloud .ng-intro{color:#e1ded5}
+.ng-network-vs-cloud a{color:#f0d77a}
+.ng-network-vs-cloud a:hover{color:#fff0ad}
+.ng-network-vs-cloud strong{color:#fff1bd}
+/* Keep text dark inside the existing light information panels and cards. */
+.ng-network-vs-cloud .ng-answer,.ng-network-vs-cloud .ng-note,.ng-network-vs-cloud .ng-warning,
+.ng-network-vs-cloud .ng-card,.ng-network-vs-cloud .ng-toc,
+.ng-network-vs-cloud blockquote{color:#262114}
+.ng-network-vs-cloud .ng-answer p,.ng-network-vs-cloud .ng-answer li,
+.ng-network-vs-cloud .ng-note p,.ng-network-vs-cloud .ng-note li,
+.ng-network-vs-cloud .ng-warning p,.ng-network-vs-cloud .ng-warning li,
+.ng-network-vs-cloud .ng-card p,.ng-network-vs-cloud .ng-card li,
+.ng-network-vs-cloud .ng-toc p,.ng-network-vs-cloud .ng-toc li,
+.ng-network-vs-cloud blockquote p{color:#383326}
+.ng-network-vs-cloud .ng-answer h2,.ng-network-vs-cloud .ng-answer h3,
+.ng-network-vs-cloud .ng-note h2,.ng-network-vs-cloud .ng-note h3,
+.ng-network-vs-cloud .ng-warning h2,.ng-network-vs-cloud .ng-warning h3,
+.ng-network-vs-cloud .ng-card h2,.ng-network-vs-cloud .ng-card h3,
+.ng-network-vs-cloud .ng-toc h2,.ng-network-vs-cloud .ng-toc h3{color:#29230f}
+.ng-network-vs-cloud .ng-toc a,.ng-network-vs-cloud .ng-answer a,
+.ng-network-vs-cloud .ng-note a,.ng-network-vs-cloud .ng-warning a,
+.ng-network-vs-cloud .ng-card a{color:#705300}
+.ng-network-vs-cloud tbody tr{color:#29251a}
+.ng-network-vs-cloud tbody tr td{color:#29251a}
+
 </style>
 <article class="ng-network-vs-cloud">
 <header class="ng-hero"><div class="ng-eyebrow">IT career comparison · Updated December 2026</div><h2>Network Engineer vs Cloud Engineer: Roles, Skills and Career Paths</h2><p>Understand what network and cloud engineers actually do, how their tools and responsibilities differ, what employers expect, and how to build practical skills for either career. Includes India-focused salary research guidance and beginner-to-job-search learning paths.</p><div class="ng-pills"><span class="ng-pill">Beginner-friendly</span><span class="ng-pill">Skills comparison</span><span class="ng-pill">India & Hyderabad</span><span class="ng-pill">Career roadmap</span></div></header>
